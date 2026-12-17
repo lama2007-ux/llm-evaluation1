@@ -1,0 +1,25 @@
+
+[
+    {
+        "id": 1,
+        "question": "Find all students from the Computer department.",
+        "expected_result": [
+            ["Aisha", "Computer", 85],
+            ["Neha", "Computer", 91]
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Find the average marks of all students.",
+        "expected_result": [
+            [80.2]
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Find the student with the highest marks.",
+        "expected_result": [
+            ["Neha", 91]
+        ]
+    }
+]
